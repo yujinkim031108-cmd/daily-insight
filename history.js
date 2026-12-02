@@ -36790,5 +36790,181 @@ window.historyData = {
         "date": "2026-11-16"
       }
     ]
+  },
+  "2026-12-03": {
+    "macro": [
+      {
+        "title": "일본 방위비 3배 증액 압박에 미 국방장관 방일 담판 임박…주한미군 분... 새 창 열림",
+        "link": "https://www.g-enews.com/view.php?ud=202612030311079520990b2dc5_1",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "물가 상승률 둔화됐지만… 농산물-에너지 등 빼면 가파른 상승세 새 창 열림",
+        "link": "https://www.donga.com/news/Economy/article/all/20261202/135132915/2",
+        "source": "동아일보",
+        "tier": "S",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "유럽증시, 위험자산 선호 회복에 2주 만 최고치… 방산·항공·바이오株... 새 창 열림",
+        "link": "https://www.newspim.com/news/view/20261203000025",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "[자본시장대전환위 왜] 수출 두 배 늘었는데 코스피는 6% 급락…정부가... 새 창 열림",
+        "link": "https://www.newspim.com/news/view/20261130001226",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "[역사와 현실]거품과 중력 새 창 열림",
+        "link": "https://www.khan.co.kr/article/202612022010005",
+        "source": "경향신문",
+        "tier": "A",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "미국 지역은행 또 파산…남의 나라 일이 아닌 이유 [잇슈 머니] 새 창 열림",
+        "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727728&ref=A",
+        "source": "KBS",
+        "tier": "S",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "수수료커녕 웃돈 얹어 광물 구할 판… 中 설비 과잉에 제련업계 ‘생존... 새 창 열림",
+        "link": "https://www.kmib.co.kr/article/20261202502336",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "뉴욕증시, 반도체주 약세에 혼조 출발… 다우 오르고 나스닥 하락 새 창 열림",
+        "link": "https://biz.chosun.com/international/international_economy/2026/12/03/5ZHMBMQT2VG5ZGUZG5NXXQUV3M/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "잠재 성장률 집계 후 첫 반등 새 창 열림",
+        "link": "https://www.chosun.com/economy/economy_general/2026/12/03/FRW5PSU6Z5DSXCZU7U5I5D5OVQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "美 11월 민간고용 7.6만명↑…이직자 임금 상승률 2년來 최고 새 창 열림",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=04749446645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "tier": "B",
+        "date": "2026-12-03"
+      }
+    ],
+    "pm_domestic": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "[울산소식]북구 '울산숲' 지방자치콘텐츠대상 수상 등 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20261202_0003892519",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "[르포] 도로엔 무인택시, 호텔엔 배달로봇…중국 일상 파고든 첨단기술 새 창 열림",
+        "link": "https://www.yna.co.kr/view/AKR20261201175500003?input=1195m",
+        "source": "연합뉴스",
+        "tier": "S",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "홍성경찰서, 연말연시 음주운전· 이륜차 특별단속 새 창 열림",
+        "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090523",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "세종 국가시범도시 선도지구 첫 주거단지…총 2,316가구 공급 새 창 열림",
+        "link": "https://www.gukjenews.com/news/articleView.html?idxno=3770264",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "아산시의회, 제269회 정례회 제2차 본회의… 조례 안·추경예산안 처리 새 창 열림",
+        "link": "https://news.tf.co.kr/read/national/2395923.htm",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-02"
+      }
+    ],
+    "ebike_delivery": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "CNB뉴스 새 창 열림",
+        "link": "https://www.cnbnews.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "르몽, 외식 점주용 AI 직원 '마몽' 출시 새 창 열림",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=04815046645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "tier": "B",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "뉴스웍스 새 창 열림",
+        "link": "https://www.newsworks.co.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "\"규제 불확실성에 투자 위축\"…전문가들 과징금 산정·집행 개선 목소리 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20261202_0003893138",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "[르포] 도로엔 무인택시, 호텔엔 배달 로봇…중국 일상 파고든 첨단기술 새 창 열림",
+        "link": "https://www.yna.co.kr/view/AKR20261201175500003?input=1195m",
+        "source": "연합뉴스",
+        "tier": "S",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "CPBC NEWS 새 창 열림",
+        "link": "https://news.cpbc.co.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "중기부, 내년 예산 18조2869억원…창업 활성화·메가프로젝트 中企 참여... 새 창 열림",
+        "link": "https://biz.chosun.com/industry/business-venture/2026/12/03/GH5WJR43RNHWDEXRBIMNGI7VVU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-02"
+      }
+    ]
   }
 };
