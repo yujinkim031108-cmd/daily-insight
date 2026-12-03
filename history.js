@@ -36966,5 +36966,188 @@ window.historyData = {
         "date": "2026-12-02"
       }
     ]
+  },
+  "2026-12-04": {
+    "macro": [
+      {
+        "title": "돌아온 20만전자·130만닉스…증권가서 포착한 '이 신호' [분석+] 새 창 열림",
+        "link": "https://www.hankyung.com/article/2026120381046",
+        "source": "한국경제",
+        "tier": "A",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "'역대 최대' 825조 예산…장바구니 챙겼지만 나랏빚 97조 더 새 창 열림",
+        "link": "https://biz.sbs.co.kr/article_hub/20000350712?division=NAVER",
+        "source": "SBS",
+        "tier": "A",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "AI 암호 해독 우려 속 혼조 마감…SK하닉 ADR 6.88%↑ [뉴욕증시 브리핑... 새 창 열림",
+        "link": "https://www.hankyung.com/article/2026120486686",
+        "source": "한국경제",
+        "tier": "A",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "금리 인상 한번에 7조씩…가계·기업 이자 올 21조 급증 새 창 열림",
+        "link": "https://www.joongang.co.kr/article/25484490",
+        "source": "중앙일보",
+        "tier": "S",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "[김영익의 이코노믹스] 경기, 주가, 대출 모두 아파트값 하락 요인으로... 새 창 열림",
+        "link": "https://www.joongang.co.kr/article/25484505",
+        "source": "중앙일보",
+        "tier": "S",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "금리상승에 취약층 코너 몰리자 … '신용회복' 긴급처방 나선 정부 새 창 열림",
+        "link": "https://www.mk.co.kr/article/12225448",
+        "source": "매일경제",
+        "tier": "B",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "중앙신문 새 창 열림",
+        "link": "https://www.jasm.co.kr",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "국제유가 , 공급 과잉 우려에 사흘 만에 하락…WTI 3%↓ 새 창 열림",
+        "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877156&plink=ORI&cooper=NAVER",
+        "source": "SBS",
+        "tier": "A",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "트럼프 \"연준의장과 통화…'인플레 입스' 말고 금리 내려야\" 새 창 열림",
+        "link": "https://www.yna.co.kr/view/AKR20261204009800071?input=1195m",
+        "source": "연합뉴스",
+        "tier": "S",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "미국 신규 실업수당 청구 18.1만 건...57년여 만에 최저 새 창 열림",
+        "link": "https://www.ytn.co.kr/_ln/0104_202612040629424279",
+        "source": "YTN",
+        "tier": "A",
+        "date": "2026-12-03"
+      }
+    ],
+    "pm_domestic": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "전차·미사일 넘어 레이더·광학까지…제노코·아이쓰리시스템 주가 요... 새 창 열림",
+        "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510818",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "구로구, 어린이들이 직접 정책 제안하는 '구로어린이나라 총회' 개최 새 창 열림",
+        "link": "https://www.m-i.kr/news/articleView.html?idxno=2027067",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "[천안시의회의회소식] 특례시 지정 촉구·민생 입법 강화 등 새 창 열림",
+        "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197098",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "기후부, 내년도 예산 25조1986억원 확정…메가프로젝트·탄소중립 집중 새 창 열림",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=01790886645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "tier": "B",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "피엠그로우·이동의즐거움, ‘전기 모빌리티 통합 서비스’ MOU 새 창 열림",
+        "link": "https://www.joongang.co.kr/article/25484241",
+        "source": "중앙일보",
+        "tier": "S",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "에너지경제 새 창 열림",
+        "link": "https://www.ekn.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-03"
+      }
+    ],
+    "ebike_delivery": [
+      {
+        "title": "한국 모토벨로 , 일본 시장 공략 위한 신규 브랜드 'Citivelos' 론칭 새 창 열림",
+        "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403294",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "'동네 한 바퀴' 홍성의 겨울은 손맛으로 익는다 새 창 열림",
+        "link": "https://www.nc.press/news/articleView.html?idxno=632569",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "배민, 영세 가맹점에 선불결제 수수료 우대 안해 새 창 열림",
+        "link": "https://www.donga.com/news/Society/article/all/20261204/135140816/2",
+        "source": "동아일보",
+        "tier": "S",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "AI에 문 여는 추격자, 빗장 거는 공룡 새 창 열림",
+        "link": "https://www.seoul.co.kr/news/economy/distribution/2026/12/04/20261204030002?wlog_tag3=naver",
+        "source": "서울신문",
+        "tier": "B",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "'재무통' 권태섭 등판… 11번가, 수익성 개선·AI 전환 속도내나 새 창 열림",
+        "link": "https://www.economytalk.kr/news/articleView.html?idxno=425693",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "[천안시의회의회소식] 특례시 지정 촉구·민생 입법 강화 등 새 창 열림",
+        "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197098",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "中 배달 라이더 2명, 교통사고 여성 40일 돌보며 휠체어 사주고 경사로... 새 창 열림",
+        "link": "https://www.wikitree.co.kr/articles/1180243",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "\"실거주 1세대 1주택의 종부세 과세 등 핵심 문제점 해소 못한 채 통과 ... 새 창 열림",
+        "link": "https://www.intn.co.kr/news/articleView.html?idxno=3000735",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-03"
+      }
+    ]
   }
 };
