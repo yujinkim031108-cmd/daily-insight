@@ -37508,5 +37508,202 @@ window.historyData = {
         "date": "2026-12-06"
       }
     ]
+  },
+  "2026-12-10": {
+    "macro": [
+      {
+        "title": "\"미국 11월 소비자물가지수 (CPI) 발표 시간에 쏠리는 눈\" 새 창 열림",
+        "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778681",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "美 금리인상 '긴축 박차'…한은 추가인상 압박 새 창 열림",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=04408326645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "tier": "B",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "미국 금리 또 인상‥증시는 선방, 이자 부담은 가계로 새 창 열림",
+        "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6872518_37004.html",
+        "source": "MBC",
+        "tier": "S",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "美와 금리차 다시 1%P로 벌어져…한은 내년에도 금리 올릴 듯 새 창 열림",
+        "link": "https://www.donga.com/news/Economy/article/all/20261210/135178120/1",
+        "source": "동아일보",
+        "tier": "S",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "금융 당국, 고액 주담대 문턱 높인다‥위험 가중치 최대 4배 적용 새 창 열림",
+        "link": "https://imnews.imbc.com/news/2026/econo/article/6872485_36932.html",
+        "source": "MBC",
+        "tier": "S",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "[사설]최고성장 속 최악소비 해법 찾아야 새 창 열림",
+        "link": "https://www.mt.co.kr/opinion/2026/12/10/2026120915355028220",
+        "source": "머니투데이",
+        "tier": "B",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "BNK부산은행, 요동치는 환율 에 수출입 기업 대응력 높인다 새 창 열림",
+        "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91286",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "삼전닉스 곳간 363조 쌓였지만…'성장의 온기' 가계로는 안 퍼져 새 창 열림",
+        "link": "https://www.ajunews.com/view/20261210182825315",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "올해의 사자성어 ‘레버리지’ [슬기로운 기자생활] 새 창 열림",
+        "link": "https://www.hani.co.kr/arti/opinion/column/1291461.html",
+        "source": "한겨레",
+        "tier": "A",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "[더나은미래 경제브리핑] AMRO, 내년 韓 경제 4%대 성장 전망...美 연준 ... 새 창 열림",
+        "link": "https://futurechosun.com/?p=169340",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-09"
+      }
+    ],
+    "pm_domestic": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "법률신문 새 창 열림",
+        "link": "https://www.lawtimes.co.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "‘2026 지쿠 라이드 리포트’ 발표! 지쿠 가 가장 바쁜 시간은 아침 9시 ... 새 창 열림",
+        "link": "https://sports.khan.co.kr/article/202612100432003?pt=nv",
+        "source": "경향신문",
+        "tier": "A",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "김원진 서해구의원, 공유킥보드 단속 인건비 미편성에 공백 우려 새 창 열림",
+        "link": "https://www.m-i.kr/news/articleView.html?idxno=2029728",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "동두천시의회 김승호·김재수 의원, 의정활동 우수의원 표창 수상 새 창 열림",
+        "link": "https://www.kyeonggi.com/article/20261210580538",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "전동화 승부 건 KGM…‘렉스턴 PHEV’에 눌러 담은 기술 새 창 열림",
+        "link": "https://economist.co.kr/article/view/ecn202612100032",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "KGM ‘렉스턴 PHEV’, 5대 미래 기술 무장…판 흔든다 새 창 열림",
+        "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/09/2026120980184.html",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "BS한양, 세종 스마트시티 첫 분양 흥행…1순위에 8892건 몰렸다 새 창 열림",
+        "link": "https://www.apnews.kr/news/articleView.html?idxno=3053980",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "경기도의회 건설교통위, 조례 안 7건 의결 새 창 열림",
+        "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546725",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-09"
+      }
+    ],
+    "ebike_delivery": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "기후 분야·키오스크·개인정보 보호…내년부터 달라지는 제도들 새 창 열림",
+        "link": "https://shindonga.donga.com/3/all/13/6495025/1",
+        "source": "동아일보",
+        "tier": "S",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "\"걸어서 배달 해\" vs \"나와서 가져가\" 청담 아파트 '정면충돌' 새 창 열림",
+        "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6872516_37004.html",
+        "source": "MBC",
+        "tier": "S",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "쿠팡이츠 서비스, 배달파트너 겨울철 안전 지원 확대 새 창 열림",
+        "link": "https://www.lawissue.co.kr/view.php?ud=202612101959221767204ead0791_12",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "[팩플] ’AI비서 끝판왕’ 메타 뮤즈 국내 상륙…모두의 AI까지 비서 전... 새 창 열림",
+        "link": "https://www.joongang.co.kr/article/25486478",
+        "source": "중앙일보",
+        "tier": "S",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "전기 오토바이 대중화 현실로…베트남 이륜차 시장 지각변동 새 창 열림",
+        "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721882",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "욕설에 침…'천룡인 아파트'가 내몬 경비원 vs 배달 원 생존 싸움 새 창 열림",
+        "link": "https://news.jtbc.co.kr/article/NB12332407?influxDiv=NAVER",
+        "source": "JTBC",
+        "tier": "A",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "“돈 내는 게 억울하면 시간을 써라”…반품도 돈 주고 사는 나라, 미국... 새 창 열림",
+        "link": "https://www.mk.co.kr/article/12231371",
+        "source": "매일경제",
+        "tier": "B",
+        "date": "2026-12-09"
+      }
+    ]
   }
 };
