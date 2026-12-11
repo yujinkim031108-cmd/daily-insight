@@ -37705,5 +37705,216 @@ window.historyData = {
         "date": "2026-12-09"
       }
     ]
+  },
+  "2026-12-11": {
+    "macro": [
+      {
+        "title": "코스피 5% 급락 5천 선 턱걸이…미 긴축·AI 투자 불안 새 창 열림",
+        "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736741&ref=A",
+        "source": "KBS",
+        "tier": "S",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "\"삼전닉스 절대 팔지 마라\"…3억 날려본 전문가의 조언 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20261211_0003906114",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "[데일리안 오늘뉴스 종합] 曺탄핵안 통과 민주당, 남겨진 건 '전면 필버... 새 창 열림",
+        "link": "https://www.dailian.co.kr/news/view/1726507/?sc=Naver",
+        "source": "데일리안",
+        "tier": "C",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "[공동락의 금리산책] 통화정책 반영하는 '시장금리' 계속 인상될까 새 창 열림",
+        "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198201",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "우리은행 중도상환수수료 연말까지 면제…주담대·전세대 금리 인하 새 창 열림",
+        "link": "https://www.news1.kr/finance/general-finance/6384474",
+        "source": "뉴스1",
+        "tier": "B",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "잔금 마련 막막한 수분양자…집단 대출 늘어도 아파트 입주 지연 새 창 열림",
+        "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306347",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "올해 외국인 '셀 코리아' 1792억 달러 …2008년 최대치 5배 넘는 사상 최대 새 창 열림",
+        "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190270.html",
+        "source": "TV조선",
+        "tier": "B",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "내년 수출 전망 '흐림'‥석유 '암울' 새 창 열림",
+        "link": "https://www.usmbc.co.kr/NewsArticle/878493",
+        "source": "MBC",
+        "tier": "S",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "영국 경제 '숨 고르기'…10월 성장률 0%, 석 달 호조 뒤 일시 정체 새 창 열림",
+        "link": "https://www.newspim.com/news/view/20261211001072",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "[책마을] 어촌마을 싱가포르는 어떻게 富國이 됐나 새 창 열림",
+        "link": "https://www.hankyung.com/article/2026121151651",
+        "source": "한국경제",
+        "tier": "A",
+        "date": "2026-12-10"
+      }
+    ],
+    "pm_domestic": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "엔비티, 공유 전기자전거 서비스 '쏘카 일레클 '에 오퍼월 연동 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20261211_0003904682",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "더스윙 , 15만대 모빌리티 운영 경험을 자율주행 기술로…스케일업 팁스... 새 창 열림",
+        "link": "https://www.venturesquare.net/1135738/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "법률신문 새 창 열림",
+        "link": "https://www.lawtimes.co.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "지쿠 ‘올바른 주차 캠페인’, 2026 대한민국 디지털 광고 대상 통합마... 새 창 열림",
+        "link": "https://sports.khan.co.kr/article/202612110558003?pt=nv",
+        "source": "경향신문",
+        "tier": "A",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "청소년 전동 킥보드 ·무면허 자동차 사고 주의보...형사처벌 넘어 ‘부모... 새 창 열림",
+        "link": "https://www.lawissue.co.kr/view.php?ud=2026121115002024519aeda69934_12",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "중앙신문 새 창 열림",
+        "link": "https://www.jasm.co.kr",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "대법원장 탄핵 가결, ‘준비만 한 계엄 성명’ 새 창 열림",
+        "link": "https://newscham.net/130296/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "【데일리 ESG 정책 브리핑】한국형 에코디자인·디지털제품여권 도입…... 새 창 열림",
+        "link": "https://www.impacton.net/news/articleView.html?idxno=31051",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "창업진흥원, 베트남 테크페스트에 K-스타트업 10개사 이끈다…동남아 사... 새 창 열림",
+        "link": "https://www.venturesquare.net/1135712/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "경기도의회 건설교통위원회, 정례회서 민생 조례 안 등 안건 의결 새 창 열림",
+        "link": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/11/20261211500260?wlog_tag3=naver",
+        "source": "서울신문",
+        "tier": "B",
+        "date": "2026-12-10"
+      }
+    ],
+    "ebike_delivery": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "영토 넓히는 테슬라 FSD… 中 이어 유럽도 ‘청신호’ 새 창 열림",
+        "link": "https://biz.chosun.com/industry/car/2026/12/11/JXCSMYYNOFH5TIHEY35653N6G4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "뉴스웍스 새 창 열림",
+        "link": "https://www.newsworks.co.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "IT조선 새 창 열림",
+        "link": "https://it.chosun.com/",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "네이버 AI 에이전트 '버드' 낙점…메타 '뮤즈'와 생태계 경쟁 새 창 열림",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=03762166645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "tier": "B",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "창원특례시, 가을 국화축제 대성공 이어 연말 자동차세 징수 총력 새 창 열림",
+        "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724097",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "조국, ' 배달 기사 금지 아파트' 논란에 \"직업에 찍는 낙인\" 새 창 열림",
+        "link": "https://www.yna.co.kr/view/AKR20261211172600001?input=1195m",
+        "source": "연합뉴스",
+        "tier": "S",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "퍼블릭뉴스통신(public news-network for TTL) 새 창 열림",
+        "link": "https://www.ttlnews.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-10"
+      }
+    ]
   }
 };
