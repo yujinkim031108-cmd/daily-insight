@@ -37916,5 +37916,139 @@ window.historyData = {
         "date": "2026-12-10"
       }
     ]
+  },
+  "2026-12-12": {
+    "macro": [
+      {
+        "title": "전쟁 리스크 완화에 반도체 '활짝'…전문가가 짚은 미국 증권시장 현황 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20261212_0003906369",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "주식시장 변동성에 따뜻한 겨울까지…소비도 위축[얼어붙은 유통가②] 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20261211_0003906085",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "“한국선 졸업해도 취업 못 하는데”…대학 3학년 절반이 이미 합격 통... 새 창 열림",
+        "link": "https://www.sedaily.com/article/20125918?ref=naver",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-11"
+      }
+    ],
+    "pm_domestic": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "엔비티, 공유 전기자전거 서비스 '쏘카 일레클 '에 오퍼월 연동 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20261211_0003904682",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "지쿠 ‘올바른 주차 캠페인’, 2026 대한민국 디지털 광고 대상 통합마... 새 창 열림",
+        "link": "https://sports.khan.co.kr/article/202612110558003?pt=nv",
+        "source": "경향신문",
+        "tier": "A",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "청소년 전동 킥보드 ·무면허 자동차 사고 주의보...형사처벌 넘어 ‘부모... 새 창 열림",
+        "link": "https://www.lawissue.co.kr/view.php?ud=2026121115002024519aeda69934_12",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "에너지경제 새 창 열림",
+        "link": "https://www.ekn.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "대법원장 탄핵 가결, ‘준비만 한 계엄 성명’ 새 창 열림",
+        "link": "https://newscham.net/130296/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "경기도의회 건설교통위원회, 정례회서 민생 조례 안 등 안건 의결 새 창 열림",
+        "link": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/11/20261211500260?wlog_tag3=naver",
+        "source": "서울신문",
+        "tier": "B",
+        "date": "2026-12-11"
+      }
+    ],
+    "ebike_delivery": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "영토 넓히는 테슬라 FSD… 中 이어 유럽도 ‘청신호’ 새 창 열림",
+        "link": "https://biz.chosun.com/industry/car/2026/12/11/JXCSMYYNOFH5TIHEY35653N6G4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "'3000만 뷰' 알바생 영상에 대박 난 이삭토스트… 배달 앱도 멈췄다 새 창 열림",
+        "link": "https://www.hankookilbo.com/news/article/A2026121214000003376?did=NA",
+        "source": "한국일보",
+        "tier": "C",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "일부러 오타까지 냈다…‘별점 4.9점’ 그 맛집의 배신 새 창 열림",
+        "link": "https://www.joongang.co.kr/article/25486927",
+        "source": "중앙일보",
+        "tier": "S",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "[안광섭 AI 진테제] 손 안의 에이전트 전쟁, 누가 승자일까 새 창 열림",
+        "link": "https://zdnet.co.kr/view/?no=20261212212202",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "대법원장 탄핵 가결, ‘준비만 한 계엄 성명’ 새 창 열림",
+        "link": "https://newscham.net/130296/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "청담동 아파트 배달 오토바이 통제 논란에…조국 “직업 낙인찍는 차별... 새 창 열림",
+        "link": "https://www.mk.co.kr/article/12232551",
+        "source": "매일경제",
+        "tier": "B",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "퍼블릭뉴스통신(public news-network for TTL) 새 창 열림",
+        "link": "https://www.ttlnews.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-11"
+      }
+    ]
   }
 };
