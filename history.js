@@ -38050,5 +38050,174 @@ window.historyData = {
         "date": "2026-12-11"
       }
     ]
+  },
+  "2026-12-13": {
+    "macro": [
+      {
+        "title": "국제유가 4개월 만에 최저…주식시장 반전 트리거 될까 새 창 열림",
+        "link": "https://www.hani.co.kr/arti/economy/finance/1291776.html",
+        "source": "한겨레",
+        "tier": "A",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "[이번주 증시] 5000선까지 밀린 코스피…오라클·마이크론이 반등 가른... 새 창 열림",
+        "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103133",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "\"美 추가 긴축, 채권값에 이미 반영…지금은 5년물 투자 적기\" 새 창 열림",
+        "link": "https://www.hankyung.com/article/2026121367211",
+        "source": "한국경제",
+        "tier": "A",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "[이번주 경제] 11월 고용·수출입물가 공개…소비자물가지수도 개편 새 창 열림",
+        "link": "https://www.news1.kr/economy/trend/6384903",
+        "source": "뉴스1",
+        "tier": "B",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "저금리의 유혹, 車 담보 대출 늘어…감가상각으로 빚이 중고차값 넘어설... 새 창 열림",
+        "link": "https://www.donga.com/news/Economy/article/all/20261213/135191375/1",
+        "source": "동아일보",
+        "tier": "S",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "가계 대출 금리 5% 돌파 빚은 매달 5조씩 늘어…벼랑 끝 30대·자영업자 새 창 열림",
+        "link": "https://www.news1.kr/economy/trend/6384806",
+        "source": "뉴스1",
+        "tier": "B",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "[뉴컬트래블] 내국인 지갑 닫고 외국인 지출 늘었다...엇갈린 관광 소비 새 창 열림",
+        "link": "https://www.nc.press/news/articleView.html?idxno=633243",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "[포토] 1700원대 얼마만이냐…기름값 30주째 하락 새 창 열림",
+        "link": "https://www.hankyung.com/article/2026121367761",
+        "source": "한국경제",
+        "tier": "A",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "[기고] 에티오피아 강뉴부대 잊지 않는 한국 새 창 열림",
+        "link": "https://www.mk.co.kr/article/12232978",
+        "source": "매일경제",
+        "tier": "B",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "中 내년 일자리·소득 방점…고용 위협하는 AI 굴기의 역설 새 창 열림",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=01403846645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "tier": "B",
+        "date": "2026-12-13"
+      }
+    ],
+    "pm_domestic": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "홍명보호와 울산 펑펑 울렸던 '남아공 챔피언' 마멜로디, 세계 정상 향해... 새 창 열림",
+        "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102215",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "서해구의회 김원진 위원장, 공유킥보드 방치 문제 개선 주문 새 창 열림",
+        "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1321839",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "에너지경제 새 창 열림",
+        "link": "https://www.ekn.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "[위클립] 12월 2주 새 창 열림",
+        "link": "https://www.laborplus.co.kr/news/articleView.html?idxno=41993",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-12"
+      }
+    ],
+    "ebike_delivery": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "북중 경제협력, 무엇이 달라졌나 [김연철 칼럼] 새 창 열림",
+        "link": "https://www.hani.co.kr/arti/opinion/column/1291810.html",
+        "source": "한겨레",
+        "tier": "A",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "직장인 이직 관심 ‘네카라쿠배’서 ‘삼전닉스’로… 언급 비중 35→68... 새 창 열림",
+        "link": "https://biz.chosun.com/it-science/ict/2026/12/13/Y5HPRQEP4RAQZLP2G7ZYRI62OE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "\"AI라서 막는 게 아니다\"…배달·여행업계, '정문' 열고 '뒷문' 잠근다 새 창 열림",
+        "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434740",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "쿠팡·네이버 시대의 종말‥AI 에이전트 패권 전쟁 [분석 이 뉴스] 새 창 열림",
+        "link": "https://imnews.imbc.com/news/2026/econo/article/10000187_36932.html",
+        "source": "MBC",
+        "tier": "S",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "[위클립] 12월 2주 새 창 열림",
+        "link": "https://www.laborplus.co.kr/news/articleView.html?idxno=41993",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "배달 앱 수수료 규제법 연내 입법 무산...15% 상한제 방식 놓고는 이견 분... 새 창 열림",
+        "link": "https://www.chosun.com/economy/economy_general/2026/12/13/2BRZ7HUWP5D5PPBGJMYCLUSURQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "기업 신규 워크아웃 막힐판…공기업 ‘3% 청년고용’도 일몰 위기 새 창 열림",
+        "link": "https://www.sedaily.com/article/20126136?ref=naver",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-12"
+      }
+    ]
   }
 };
