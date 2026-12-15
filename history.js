@@ -38409,5 +38409,37 @@ window.historyData = {
         "date": "2026-12-14"
       }
     ]
+  },
+  "2026-12-16": {
+    "pm_domestic": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-15"
+      },
+      {
+        "title": "사각, 인도네시아 베네와 AI 기반 전기 오토바이 보험 개발 협약 새 창 열림",
+        "link": "https://biz.chosun.com/industry/business_info/2026/12/15/FRODYADAWJB2ZLGVYRU7G7TLYQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-15"
+      },
+      {
+        "title": "'피지컬 AI 정조준' 퀄컴ㆍ'영혼의 파트너' 한국…무엇이 특별한가 봤더... 새 창 열림",
+        "link": "https://www.econovill.com/news/articleView.html?idxno=760389",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-15"
+      },
+      {
+        "title": "의왕시의회 김태흥 의원, “PM 견인비용 사업자 부담…보행안전 예산 실... 새 창 열림",
+        "link": "https://www.metroseoul.co.kr/article/20261214501274",
+        "source": "서울신문",
+        "tier": "B",
+        "date": "2026-12-16"
+      }
+    ]
   }
 };
