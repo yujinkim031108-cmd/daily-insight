@@ -38606,5 +38606,181 @@ window.historyData = {
         "date": "2026-12-15"
       }
     ]
+  },
+  "2026-12-17": {
+    "macro": [
+      {
+        "title": "美 연준 부의장 \"내년 금리 결정, 에너지 가격·AI 투자가 관건\" 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20261217_0003912835",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "2022년과 다른 긴축…“고 물가 고착화 막아라” 선제 대응 [다시 긴축의... 새 창 열림",
+        "link": "https://biz.heraldcorp.com/article/10972572?ref=naver",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "한국은행 지방 이전 반발, 중앙은행 독립성 훼손인가…해외 사례 따져보... 새 창 열림",
+        "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303004",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "“이젠 정말 버티기 힘들다”…미 금리 인상 충격에 강남·한강벨트 급... 새 창 열림",
+        "link": "https://www.mk.co.kr/article/12235694",
+        "source": "매일경제",
+        "tier": "B",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "[김성준-칼럼] 한·미 금리차 1%p 재확대, ‘고금리 장기화’ 파고 넘을... 새 창 열림",
+        "link": "https://hbnpress.com/news/view/1065582904566151",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "금리인상 이제 시작인데…10월 은행권 대출 연체 율 10년래 최대 새 창 열림",
+        "link": "https://www.mediapen.com/news/view/1145430",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "뉴욕 3대 증시 반등 힘입어 코스피 상승 출발 새 창 열림",
+        "link": "https://www.ytn.co.kr/_ln/0102_202612171147393621",
+        "source": "YTN",
+        "tier": "A",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "호르무즈서 아덴만까지, 번지는 유조선 피격… 국제유가 급등 새 창 열림",
+        "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741490&ref=A",
+        "source": "KBS",
+        "tier": "S",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "최태원 \"韓 경제 남은 시간 5년…60년 성장 신화 사라질 수도\" 새 창 열림",
+        "link": "https://www.newspost.kr/news/articleView.html?idxno=228586",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "폭염 피해 임시일용직 집중…소득 감소 연간 60만원 새 창 열림",
+        "link": "https://www.hani.co.kr/arti/economy/economy_general/1292426.html",
+        "source": "한겨레",
+        "tier": "A",
+        "date": "2026-12-17"
+      }
+    ],
+    "pm_domestic": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "지쿠 , 공유 모빌리티 혁신 이끈 ‘2026 최우수 도시’ 5곳 발표 새 창 열림",
+        "link": "https://sports.khan.co.kr/article/202612170457003?pt=nv",
+        "source": "경향신문",
+        "tier": "A",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "시민의 생각이 정책이 된다... 세종 시민청 첫걸음 새 창 열림",
+        "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295119&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+        "source": "오마이뉴스",
+        "tier": "C",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "KOTRA해외시장뉴스 새 창 열림",
+        "link": "https://dream.kotra.or.kr/kotranews/index.do",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "토요타, 2028년부터 종단간 자율주행 AI 탑재…2031년 15개 차종 확대 새 창 열림",
+        "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723334",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "에브리봇 모빌리티 , 스트럿 자율주행 모빌리티 ‘ev1’ 국내 출시…AI 모... 새 창 열림",
+        "link": "https://www.mk.co.kr/article/12235511",
+        "source": "매일경제",
+        "tier": "B",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "에너지경제 새 창 열림",
+        "link": "https://www.ekn.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-17"
+      }
+    ],
+    "ebike_delivery": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "구리시, 올해 특별교부세 55억원…전년 대비 72% 늘어 새 창 열림",
+        "link": "https://www.yna.co.kr/view/AKR20261217069800060?input=1195m",
+        "source": "연합뉴스",
+        "tier": "S",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "배달 ·택배기사, 아파트의 '높은 문턱'…되풀이되는 갈등, 해법 없나 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20261217_0003913014",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "\"올해 가장 많이 먹은 치킨은?\" bhc, 연말 고객 감사제 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20261217_0003913001",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "\"AI 에이전트 부상으로 전자상거래 접점·결제망 경쟁 격화… 데이터 제... 새 창 열림",
+        "link": "https://www.mtnews.net/news/articleView.html?idxno=26860",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "아파트 ' 라이더 출입 제한' 갈등 속, '천룡인아파트 방지법' 발의 새 창 열림",
+        "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295131&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+        "source": "오마이뉴스",
+        "tier": "C",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "오토바이 금지, 집회도 안 돼… 배달 라이더만 찍어 장벽 높였다 새 창 열림",
+        "link": "https://www.seoul.co.kr/news/society/2026/12/17/20261217008004?wlog_tag3=naver",
+        "source": "서울신문",
+        "tier": "B",
+        "date": "2026-12-16"
+      }
+    ]
   }
 };
