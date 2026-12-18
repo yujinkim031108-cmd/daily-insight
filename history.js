@@ -38782,5 +38782,202 @@ window.historyData = {
         "date": "2026-12-16"
       }
     ]
+  },
+  "2026-12-18": {
+    "macro": [
+      {
+        "title": "日 11월 근원 소비자물가 2.6% 상승…목표치 2% 3개월째 웃돌아 새 창 열림",
+        "link": "https://www.yna.co.kr/view/AKR20261218055100073?input=1195m",
+        "source": "연합뉴스",
+        "tier": "S",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "[정원석의 매크로리뷰 <49> 메모리 슈퍼사이클의 균열] AI 수익성 따지는... 새 창 열림",
+        "link": "https://economychosun.com/site/data/html_dir/2026/12/12/2026121200017.html",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "블룸버그 이코노믹스 \"한은 이전, 통화정책 영향 없지만\"…신뢰성 위험... 새 창 열림",
+        "link": "https://biz.sbs.co.kr/article_hub/20000353702?division=NAVER",
+        "source": "SBS",
+        "tier": "A",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "한은 노조 “지방 이전 중단하라” 파업 예고… 與 “전쟁 거론, 선 넘어... 새 창 열림",
+        "link": "https://www.donga.com/news/Economy/article/all/20261218/135222371/2",
+        "source": "동아일보",
+        "tier": "S",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "연말 은행권 '장부 마감' … 대출 조이고 상환 유도, 부실채권 정리 새 창 열림",
+        "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850123.html",
+        "source": "뉴데일리",
+        "tier": "C",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "“당장 먹고 살 돈도 없는데 노후가 문제냐”…결국 퇴직연금까지 손대... 새 창 열림",
+        "link": "https://www.sedaily.com/article/20128395?ref=naver",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "코스피, 장중 5,200 회복...상승 폭은 오르락내리락 새 창 열림",
+        "link": "https://www.ytn.co.kr/_ln/0102_202612181147452283",
+        "source": "YTN",
+        "tier": "A",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "유가 따라 할인·챗GPT 구독료 혜택…올해 주목받은 카드 10종 새 창 열림",
+        "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096727",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "금융당국, 내년 정책금융에 261조 원 공급 새 창 열림",
+        "link": "https://www.ytn.co.kr/_ln/0102_202612181100172146",
+        "source": "YTN",
+        "tier": "A",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "성장세 지속, 소비 회복에 달렸다 새 창 열림",
+        "link": "https://economychosun.com/site/data/html_dir/2026/12/13/2026121300009.html",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-17"
+      }
+    ],
+    "pm_domestic": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "KPI뉴스 새 창 열림",
+        "link": "https://www.kpinews.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "지쿠 , 공유 모빌리티 혁신 이끈 ‘2026 최우수 도시’ 5곳 발표 새 창 열림",
+        "link": "https://sports.khan.co.kr/article/202612170457003?pt=nv",
+        "source": "경향신문",
+        "tier": "A",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "\"성탄절 명동에 순간 최대 7만명 인파\"…중구, 안전관리 총력 새 창 열림",
+        "link": "https://www.yna.co.kr/view/AKR20261217169600004?input=1195m",
+        "source": "연합뉴스",
+        "tier": "S",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "시민의 생각이 정책이 된다... 세종 시민청 첫걸음 새 창 열림",
+        "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295119&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+        "source": "오마이뉴스",
+        "tier": "C",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "정부, 야간배송 종사자 연속근무 제한 검토한다 새 창 열림",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=02932326645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "tier": "B",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "구리시, 2026년 특별교부세 55억원 확보…역대 최대 규모 새 창 열림",
+        "link": "https://www.eroun.net/news/articleView.html?idxno=99466",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "트립스토어, 여행상품 500만개를 AI 에이전트와 연결…메타·시에라 주도... 새 창 열림",
+        "link": "https://www.venturesquare.net/1138325/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "수원특례시의회, 제406회 정례회 폐회·송년회 개최…김미경 의장 “시... 새 창 열림",
+        "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171627253050863",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-17"
+      }
+    ],
+    "ebike_delivery": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "[신재훈의 시네마 경영 <27> ‘바람을 길들인 풍차소년’] 소니는 왜 게... 새 창 열림",
+        "link": "https://economychosun.com/site/data/html_dir/2026/12/13/2026121300006.html",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "송년회부터 홈파티까지…식품·외식업계 연말 특수 잡기 경쟁 새 창 열림",
+        "link": "https://www.yna.co.kr/view/AKR20261218069200030?input=1195m",
+        "source": "연합뉴스",
+        "tier": "S",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "'방산 상생수준평가' 해보니…최우수 한화시스템 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20261218_0003914669",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "[단독] 쿠팡·네이버 이어 캐치테이블도…외부 AI 비서 무단 접속 막았... 새 창 열림",
+        "link": "https://www.mk.co.kr/article/12237651",
+        "source": "매일경제",
+        "tier": "B",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "정부, 야간배송 종사자 연속근무 제한 검토한다 새 창 열림",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=02932326645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "tier": "B",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "한준호 이해충돌 논란...권익위 \"14일 내 회피 신청\" [뉴스퀘어10] 새 창 열림",
+        "link": "https://www.ytn.co.kr/_ln/0101_202612181057338924",
+        "source": "YTN",
+        "tier": "A",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "아파트- 배달 기사 갈등 수 년째‥ 플랫폼 은 '나 몰라라' 새 창 열림",
+        "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001491_37012.html",
+        "source": "MBC",
+        "tier": "S",
+        "date": "2026-12-18"
+      }
+    ]
   }
 };
