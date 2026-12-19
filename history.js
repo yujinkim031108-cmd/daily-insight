@@ -38979,5 +38979,211 @@ window.historyData = {
         "date": "2026-12-18"
       }
     ]
+  },
+  "2026-12-19": {
+    "macro": [
+      {
+        "title": "뉴욕연은 총재 “AI 붐 탓 인플레”…추가긴축 가능성 내비쳐 새 창 열림",
+        "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743209&ref=A",
+        "source": "KBS",
+        "tier": "S",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "나스닥 주간 5.5% 반등, 사흘 만에 7.7%…방향은 23일 밤 11월 PCE가 가른... 새 창 열림",
+        "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637745",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "데일리브리프 새 창 열림",
+        "link": "https://www.dailybrief.co.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "\"증시 변동성 피하자\"…채권 36조·외화로 대이동[피난처 찾은 개미들①... 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20261218_0003915186",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "금융연 \"은행 건전성 4년 넘게 악화…중기 대출 연체율 3.5배로\" 새 창 열림",
+        "link": "https://biz.sbs.co.kr/article_hub/20000353864?division=NAVER",
+        "source": "SBS",
+        "tier": "A",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "6개월 만에 대출 금리 0.84%P 뛰었다…변동금리 차주 덮친 이자 충격 새 창 열림",
+        "link": "https://www.joongang.co.kr/article/25488855",
+        "source": "중앙일보",
+        "tier": "S",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "\"삼전닉스, 내년 주주환원 400조 가능…전고점 다시 간다\" 새 창 열림",
+        "link": "https://www.hankyung.com/article/202612087525i",
+        "source": "한국경제",
+        "tier": "A",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "주유소 기름값 31주째 하락...리터당 평균 1,833.5원 새 창 열림",
+        "link": "https://www.ytn.co.kr/_ln/0102_202612191116538093",
+        "source": "YTN",
+        "tier": "A",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "[연합뉴스 이 시각 헤드라인] - 10:30 새 창 열림",
+        "link": "https://www.yna.co.kr/view/AKR20261219029800011?input=1195m",
+        "source": "연합뉴스",
+        "tier": "S",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "[그래픽뉴스] 11월 고용시장, ‘화이트칼라’ 늘고 ‘블루칼라’ 줄었다 새 창 열림",
+        "link": "https://kidd.co.kr/news/248542",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-18"
+      }
+    ],
+    "pm_domestic": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "APEC 효과 이어간다…경주, 체류관광 늘리고 기업 해외 진출 지원 새 창 열림",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=03749046645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "tier": "B",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "'면허도 헬멧도 필요 無'…유명 女 스타, 민폐 된 전동 킥보드 에 \"이상... 새 창 열림",
+        "link": "https://mhnse.com/news/articleView.html?idxno=1742010",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "세종시민 1502명의 참여…생활 불편 바꿀 정책안 11건 새 창 열림",
+        "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2457437",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "[인도 특징주] 코탁 마힌드라, 이륜차 성장률 전망치 상향...관련주 목표... 새 창 열림",
+        "link": "https://www.newspim.com/news/view/20261218001086",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "수원특례시의회, 제406회 정례회 폐회·송년회 개최…김미경 의장 “시... 새 창 열림",
+        "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171627253050863",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-18"
+      }
+    ],
+    "ebike_delivery": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "[신재훈의 시네마 경영 <27> ‘바람을 길들인 풍차소년’] 소니는 왜 게... 새 창 열림",
+        "link": "https://economychosun.com/site/data/html_dir/2026/12/13/2026121300006.html",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "제동 걸린 ‘ 배달 앱 수수료 상한제’… 언제까지 을끼리 싸움 붙일 텐가 새 창 열림",
+        "link": "https://h21.hani.co.kr/arti/economy/economy_general/60333.html",
+        "source": "한겨레",
+        "tier": "A",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "‘미국 차별’ 반박한 공정위원장…“국적 관계없이 법 집행” 새 창 열림",
+        "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743203&ref=A",
+        "source": "KBS",
+        "tier": "S",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "크립토 VC 해시드의 ‘소셜 비서’ 부이, 에이전트 결제 선점 노린다 새 창 열림",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=01735126645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "tier": "B",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "EBN 새 창 열림",
+        "link": "https://www.ebn.co.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "연봉 높으면 더 비싼 물건 추천한다고?…AI 비서, 정말 내 편일까 새 창 열림",
+        "link": "https://weekly.chosun.com/news/articleView.html?idxno=60847",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-18"
+      }
+    ],
+    "pm_overseas": [
+      {
+        "title": "Sydney's Share Bike Reset: How NSW Wrote Australia's First Rules for Shared E-Bikes",
+        "link": "https://micromobility.substack.com/p/sydneys-share-bike-reset-how-nsw",
+        "source": "Micromobility Substack",
+        "tier": "",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "Why Shared Scooters Need Better Positioning",
+        "link": "https://micromobility.substack.com/p/why-shared-scooters-need-better-positioning",
+        "source": "Micromobility Substack",
+        "tier": "",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "🔋US Brings E-Bike and Scooter Batteries Under Federal Safety Rules",
+        "link": "https://micromobility.substack.com/p/us-brings-e-bike-and-scooter-batteries",
+        "source": "Micromobility Substack",
+        "tier": "",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "Voi Study Puts £224m Value on Its UK Services",
+        "link": "https://micromobility.substack.com/p/voi-study-puts-224m-value-on-its",
+        "source": "Micromobility Substack",
+        "tier": "",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Divvy Surpasses 7.5m Rides in Its Busiest Year Yet",
+        "link": "https://micromobility.substack.com/p/divvy-surpasses-75m-rides-in-its",
+        "source": "Micromobility Substack",
+        "tier": "",
+        "date": "2026-12-07"
+      }
+    ]
   }
 };
