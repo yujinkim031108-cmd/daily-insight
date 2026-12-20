@@ -39185,5 +39185,146 @@ window.historyData = {
         "date": "2026-12-07"
       }
     ]
+  },
+  "2026-12-20": {
+    "macro": [
+      {
+        "title": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까 새 창 열림",
+        "link": "https://www.yna.co.kr/view/AKR20261219000700008?input=1195m",
+        "source": "연합뉴스",
+        "tier": "S",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "산타랠리 기다리는 코스피…美 11월 PCE가 최대 분수령 새 창 열림",
+        "link": "https://news.tf.co.kr/read/economy/2403242.htm",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "추락한 금값에 금반지 사러 줄 선 시민들, 금 사들이는 중앙은행…2027년... 새 창 열림",
+        "link": "https://magazine.hankyung.com/business/article/202612174965b",
+        "source": "한국경제",
+        "tier": "A",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "이번주 국내 주요 금융일정(12.20~12.27) 새 창 열림",
+        "link": "https://www.newspim.com/news/view/20261218001087",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "새해 은행 대출 문턱 낮아질 듯… 내년 가계대출 증가율 3% 안팎 전망 새 창 열림",
+        "link": "https://www.chosun.com/economy/stock-finance/2026/12/20/PFJIIZGUG5F7FNV6KDCS4DCKOM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "고금리 부르는 고환율…반도체 웃을 때 내수는 '이중고' 새 창 열림",
+        "link": "https://www.news1.kr/economy/trend/6392056",
+        "source": "뉴스1",
+        "tier": "B",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "“원화 강세에 외화가 싸보여”… 달러 ·위안·엔화예금 올 들어 급증 새 창 열림",
+        "link": "https://www.joongang.co.kr/article/25489101",
+        "source": "중앙일보",
+        "tier": "S",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "시장의 반전 드라마는 ‘인플레’에서 시작될 것 [베스트 애널리스트 추... 새 창 열림",
+        "link": "https://magazine.hankyung.com/business/article/202612164289b",
+        "source": "한국경제",
+        "tier": "A",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "집값 하락에도 대출 빗장 유지···금융당국, 총량규제 손질 검토 새 창 열림",
+        "link": "https://www.seoulfn.com/news/articleView.html?idxno=646276",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "아르헨 실업률 8.3%…밀레이 긴축정책에 산업·기업 붕괴 가속 새 창 열림",
+        "link": "https://www.yna.co.kr/view/AKR20261219061100009?input=1195m",
+        "source": "연합뉴스",
+        "tier": "S",
+        "date": "2026-12-20"
+      }
+    ],
+    "pm_domestic": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "초이스경제 새 창 열림",
+        "link": "https://www.choicenews.co.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "제3대 세종시청소년의회, 1년간의 의정활동 마무리 새 창 열림",
+        "link": "https://www.ibabynews.com/news/articleView.html?idxno=158585",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-19"
+      }
+    ],
+    "ebike_delivery": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "전동킥보드 배터리 화재 1~2분 만에 진압…전국 첫 소화수조 개발됐다 새 창 열림",
+        "link": "https://biz.heraldcorp.com/article/10973203?ref=naver",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "서울시, 청년 맞춤형 9천900원 한 끼 출시…슬로우캘리와 협업 새 창 열림",
+        "link": "https://www.yna.co.kr/view/AKR20261220018200004?input=1195m",
+        "source": "연합뉴스",
+        "tier": "S",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "뉴스버스 새 창 열림",
+        "link": "https://www.newsverse.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "배민·쿠팡이츠·카카오모빌리티 등 8곳 배달 대행 인증 유지 새 창 열림",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=01413686645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "tier": "B",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "제동 걸린 ‘ 배달 앱 수수료 상한제’… 언제까지 을끼리 싸움 붙일 텐가 새 창 열림",
+        "link": "https://h21.hani.co.kr/arti/economy/economy_general/60333.html",
+        "source": "한겨레",
+        "tier": "A",
+        "date": "2026-12-20"
+      }
+    ]
   }
 };
