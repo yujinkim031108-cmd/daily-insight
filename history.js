@@ -39326,5 +39326,167 @@ window.historyData = {
         "date": "2026-12-20"
       }
     ]
+  },
+  "2026-12-21": {
+    "macro": [
+      {
+        "title": "\"한끼 1만원 이하 식당 어딘가요?\" 거지맵 확산에…서울시도 나섰다 새 창 열림",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=01807286645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "tier": "B",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "韓, OECD 38개국 중 올해 경제성적 2위…英이코노미스트 \"AI 특수\" 새 창 열림",
+        "link": "https://www.news1.kr/world/northeast-asia/6393598",
+        "source": "뉴스1",
+        "tier": "B",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "뉴스트리코리아 새 창 열림",
+        "link": "https://www.newstree.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "[오늘의 주요일정·21일] 제천 스포츠센터 화재 9주기 추모식 새 창 열림",
+        "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248781",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "MS투데이 새 창 열림",
+        "link": "https://www.mstoday.co.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "코픽스 3.6%·주담대 상단 6% 돌파…\"내년 봄 이자 충격 온다\" 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20261220_0003916246",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "개인·기관 '사자' 코스피 장중 5200 넘어…코스닥 초반 2% 급등 새 창 열림",
+        "link": "https://biz.sbs.co.kr/article_hub/20000354050?division=NAVER",
+        "source": "SBS",
+        "tier": "A",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "예멘 후티 반군, 사우디 가스시설 공격…중동 에너지 공급망 불안 고조 새 창 열림",
+        "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=520815",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "딜사이트 새 창 열림",
+        "link": "https://dealsite.co.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-20"
+      }
+    ],
+    "pm_domestic": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "[시승기] 거대한 달항아리의 환대…제네시스 GV90 네오룬 새 창 열림",
+        "link": "https://www.yna.co.kr/view/AKR20261218001100003?input=1195m",
+        "source": "연합뉴스",
+        "tier": "S",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "'발견'은 알고리즘, '확인'은 공연장…J-팝 10년의 현재진행형 '스포티파... 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20261221_0003916662",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "반정부 폭력사태 번진 네타냐후파 시위…\"이성 잃은 우파\" 공포 새 창 열림",
+        "link": "https://www.news1.kr/world/middleeast-africa/6393519",
+        "source": "뉴스1",
+        "tier": "B",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "에너지경제 새 창 열림",
+        "link": "https://www.ekn.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "고찬양 서울시의원 “공유자전거 무단 방치, 견인료 4만 원 부과만으론... 새 창 열림",
+        "link": "https://www.globalepic.co.kr/view.php?ud=2026122110240178124ee4ea3d05_29",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-20"
+      }
+    ],
+    "ebike_delivery": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "전남창조경제혁신센터 투자기업 코리아모빌리티, LIPS 매칭 융자에 이어... 새 창 열림",
+        "link": "https://www.etnews.com/20261221000010",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "스타벅스코리아·배민, 지역 어린이 초청 행사 새 창 열림",
+        "link": "https://www.yna.co.kr/view/AKR20261221027900030?input=1195m",
+        "source": "연합뉴스",
+        "tier": "S",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "CATCH NEWS 새 창 열림",
+        "link": "https://www.catchnews.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "“T멤버십으로 카페·여행·전시 즐기세요”…SK텔레콤, 연말연시 혜택... 새 창 열림",
+        "link": "https://www.metroseoul.co.kr/article/20261221500195",
+        "source": "서울신문",
+        "tier": "B",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "오늘의뉴스 점심 브리핑 - 온누리상품권 할인에서 비대면진료 제도화까... 새 창 열림",
+        "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305848",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "2027년 중소기업 과제와 대응 새 창 열림",
+        "link": "https://www.kbiznews.co.kr/news/articleView.html?idxno=200072",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-21"
+      }
+    ]
   }
 };
