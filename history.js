@@ -39488,5 +39488,188 @@ window.historyData = {
         "date": "2026-12-21"
       }
     ]
+  },
+  "2026-12-22": {
+    "macro": [
+      {
+        "title": "美 요구는 3배였다…日, 주일미군 주둔비 역대 최대 증액 추진 새 창 열림",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=03548966645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "tier": "B",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "미국 AI 투자 내년에도 확대…“추가 금리 인상이 변수” 새 창 열림",
+        "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745222&ref=A",
+        "source": "KBS",
+        "tier": "S",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "금리 1%p 오르면 기업 순부담률 0.49% … 중소기업은 고 금리 직격탄 새 창 열림",
+        "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250205.html",
+        "source": "뉴데일리",
+        "tier": "C",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "내년 3.9% 성장 전망에도 내수 '꽁꽁'…정부, 민생에 50조원 투입 새 창 열림",
+        "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318287",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "집 가진 청년 빚 급증…무주택 또래와 7배 차 새 창 열림",
+        "link": "https://biz.sbs.co.kr/article_hub/20000354359?division=NAVER",
+        "source": "SBS",
+        "tier": "A",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "이찬진 금감원장 \"내년에도 가계 대출 총량규제 유효\"…' 대출 옥죄기' 계... 새 창 열림",
+        "link": "https://biz.sbs.co.kr/article_hub/20000354080?division=NAVER",
+        "source": "SBS",
+        "tier": "A",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "물가 안정 기대에 1월 채권시장 심리 개선··· 환율 상승 우려는 확대 새 창 열림",
+        "link": "https://www.seoulfn.com/news/articleView.html?idxno=646466",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "정부, 내년 경제성장률 3.9% 전망…반도체 호황에 내수 회복 기대 새 창 열림",
+        "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=92030",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "[이슈PICK+] 정부, 내년 성장률 전망 3.9%로 상향···양극화 해소에 50... 새 창 열림",
+        "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410789",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-22"
+      }
+    ],
+    "pm_domestic": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "[시승기] 거대한 달항아리의 환대…제네시스 GV90 네오룬 새 창 열림",
+        "link": "https://www.yna.co.kr/view/AKR20261218001100003?input=1195m",
+        "source": "연합뉴스",
+        "tier": "S",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "지쿠 , 올해 월 탑승자 100만명 첫 돌파… 1분마다 120명 탔다 새 창 열림",
+        "link": "https://biz.chosun.com/it-science/ict/2026/12/22/J4DW3O5MMFF63DI6ZXFGGFFUME/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "[청소년뉴스] 삼양그룹 수당재단, 가족돌봄청소년 지원 장학금 4억 5,000... 새 창 열림",
+        "link": "https://www.ibabynews.com/news/articleView.html?idxno=158684",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "고찬양 서울시의원 “공유자전거 견인료 4만원만으론 한계…종합 관리... 새 창 열림",
+        "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065589082486457",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "임대형 인공지능 데이터센터 통합투자세액공제 한시 적용 새 창 열림",
+        "link": "https://www.taxtimes.co.kr/news/article.html?no=278365",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "에브리봇 모빌리티 , 코레일과 AI 자율주행 모빌리티 실증…수서역서 시범... 새 창 열림",
+        "link": "https://www.mk.co.kr/article/12239146",
+        "source": "매일경제",
+        "tier": "B",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "유기훈 서울시의원 \"공유자전거 견인료 4만원보다 관리체계 개선이 먼저... 새 창 열림",
+        "link": "https://www.ppss.kr/news/articleView.html?idxno=327917",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-22"
+      }
+    ],
+    "ebike_delivery": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "이준영의 WE(66회) 새 창 열림",
+        "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547680",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "가족과 나와 집[왕겅우 회고록] 새 창 열림",
+        "link": "https://www.pressian.com/pages/articles/2026120811323867744?utm_source=naver&utm_medium=search",
+        "source": "프레시안",
+        "tier": "C",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "카카오멤버십, 소규모 선착순 회원 모집 한 달 반만에 마감 … 내년 정... 새 창 열림",
+        "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250092.html",
+        "source": "뉴데일리",
+        "tier": "C",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "“쿠팡이츠 결합 판매 제재는 과도해” 새 창 열림",
+        "link": "https://www.joongang.co.kr/article/25489575",
+        "source": "중앙일보",
+        "tier": "S",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "홍지선 장관 “새벽배송 제한 검토한 바 없어”…논란 진화 나서 새 창 열림",
+        "link": "https://www.sedaily.com/article/20129329?ref=naver",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "배민, ‘한그릇’ 배달 비 지원 내년 2월까지 연장…신규 업주에 건당 최... 새 창 열림",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=02742086645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "tier": "B",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "사모펀드 인수 후 싸이버거 1800원 올랐다… 외식물가 인상 압박 논란 새 창 열림",
+        "link": "https://biz.chosun.com/distribution/food/2026/12/22/CMFKNMB2TZHXPFQLPFZ2H4XZNY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-22"
+      }
+    ]
   }
 };
