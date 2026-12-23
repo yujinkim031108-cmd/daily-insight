@@ -39671,5 +39671,202 @@ window.historyData = {
         "date": "2026-12-22"
       }
     ]
+  },
+  "2026-12-23": {
+    "macro": [
+      {
+        "title": "세계 중앙은행, 2027년 5대 난제 직면…고 물가 ·AI 투자 붕괴 위험·정치... 새 창 열림",
+        "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261223010009636",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "'신용등급 강등' 엔비디아 4.6% 급락에도 … 코스피, 외인·기관 '사자'에... 새 창 열림",
+        "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350061.html",
+        "source": "뉴데일리",
+        "tier": "C",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "한은 “ 기준금리 0.75%포인트 올리면 2년 후 서울 아파트 가격 11%↓\" 새 창 열림",
+        "link": "https://www.chosun.com/economy/economy_general/2026/12/23/5PUWSOAKJVD57OIPD3JJSYOAUM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "금통위 원 \"금리 인상, 금융불안 예방…취약 부문은 주시\"[금안보고서] 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20261223_0003920515",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "한은 “금리 인상, 시차 두고 주택 가격 하락 효과” 새 창 열림",
+        "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746353&ref=A",
+        "source": "KBS",
+        "tier": "S",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "“기준금리 0.75%p 인상, 2년 뒤 서울 아파트값 11.3% 낮추는 효과” 새 창 열림",
+        "link": "https://www.dailian.co.kr/news/view/1731078/?sc=Naver",
+        "source": "데일리안",
+        "tier": "C",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "韓 '1인당 GDP' 日에 역전…내년엔 5만 달러 보인다 새 창 열림",
+        "link": "https://biz.sbs.co.kr/article_hub/20000354620?division=NAVER",
+        "source": "SBS",
+        "tier": "A",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "정유업계 \"석유최고가격제 해제 환영\"…수출 한도 상향·손실보전 협의... 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20261223_0003920600",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "주산연 \"내년 전국 집값 0.6% 하락…서울은 0.5% 상승\" 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20261223_0003920778",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "\"북한이탈주민, 임금·근속기간 늘었지만 고용률은 떨어져\" 새 창 열림",
+        "link": "https://www.yna.co.kr/view/AKR20261223081100504?input=1195m",
+        "source": "연합뉴스",
+        "tier": "S",
+        "date": "2026-12-23"
+      }
+    ],
+    "pm_domestic": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "주낙영 경주시장, 관광객 6000만 시대, 미래차·원자력 산업 키운다 [신... 새 창 열림",
+        "link": "https://www.segye.com/newsView/20261222516939?OutUrl=naver",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "지쿠 , 2026년 연말결산···월 탑승자 100만 돌파 새 창 열림",
+        "link": "https://sports.khan.co.kr/article/202612230643003?pt=nv",
+        "source": "경향신문",
+        "tier": "A",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "공유 킥보드 ·자전거 '지쿠' 월 탑승자 100만 명 넘었다, 셋 중 한 명은... 새 창 열림",
+        "link": "https://platum.kr/archives/301871",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "정순영 화성시의원, 개인형 이동장치 무단방치 예방 나서 새 창 열림",
+        "link": "https://www.asiatime.co.kr/article/20261222500360",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "하노이시, 내년부터 '저배출구역(LEZ)' 확대…화석연료 차량호출 이륜차 ... 새 창 열림",
+        "link": "https://www.insidevina.com/news/articleView.html?idxno=44814",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "경북매일신문 새 창 열림",
+        "link": "https://www.kbmaeil.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "에브리봇 모빌리티 , 자체 개발 전동휠체어 '에브리고 H500' 출시 새 창 열림",
+        "link": "https://www.hellot.net/news/article.html?no=117347",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "[나의 의정일지] 조명자 경기도의회 건설교통위 위원 새 창 열림",
+        "link": "https://www.kyeongin.com/article/1777410",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-22"
+      }
+    ],
+    "ebike_delivery": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "\"글로벌에스엠, 폴더블·로봇 수요 확대 수혜…기업가치 재평가 기대\" 새 창 열림",
+        "link": "https://www.mt.co.kr/stock/2026/12/23/2026122310275331882",
+        "source": "머니투데이",
+        "tier": "B",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "배민, 식품 넘어 패션까지…제너럴아이디어 입점으로 퀵커머스 확대 새 창 열림",
+        "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247235",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "[2026 유통 결산]갑질에 짬짜미…'공정위 레이더' 걸린 유통가 새 창 열림",
+        "link": "https://news.bizwatch.co.kr/article/consumer/2026/12/16/0013",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "요기요 , 크리스마스 맞아 피자헛 단독 할인 프로모션 새 창 열림",
+        "link": "https://www.news1.kr/industry/distribution/6396382",
+        "source": "뉴스1",
+        "tier": "B",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "체인로지스·에스피모빌리티 맞손… 배달 용 전기이륜차 '캄페온' 첫 도입 새 창 열림",
+        "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324232",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "1240억 '상생 배달 앱' 사업자 선정 해 넘기나…시행 앞두고 신중 새 창 열림",
+        "link": "https://www.news1.kr/industry/sb-founded/6395428",
+        "source": "뉴스1",
+        "tier": "B",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "소상공인 \"민생경제 대책 환영…특단 대책 필요\"[2027 경제정책] 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20261223_0003920915",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2026-12-22"
+      }
+    ]
   }
 };
