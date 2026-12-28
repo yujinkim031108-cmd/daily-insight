@@ -40213,5 +40213,160 @@ window.historyData = {
         "date": "2026-12-27"
       }
     ]
+  },
+  "2026-12-28": {
+    "macro": [
+      {
+        "title": "미국투자이민(EB-5) 최소 투자금 내년부터 93만7500달러로 인상… 5년마... 새 창 열림",
+        "link": "https://biz.chosun.com/industry/business_info/2026/12/28/SFPOBLI2GRAVNFMWMV3LZI7HRM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-27"
+      },
+      {
+        "title": "뉴스Q 새 창 열림",
+        "link": "https://www.newsq.co.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-27"
+      },
+      {
+        "title": "행정수도 세종시 금융정책 중심지 부상…국가 경제정책 공조 기대 새 창 열림",
+        "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2458697",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-27"
+      },
+      {
+        "title": "윤희석 \"국힘, 내년 봄 조기 전대 가능성 커…한동훈 복당이 분수령\"[뉴... 새 창 열림",
+        "link": "https://www.nocutnews.co.kr/news/6627701?utm_source=naver&utm_medium=article&utm_campaign=20261228103802",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-27"
+      },
+      {
+        "title": "테크M 새 창 열림",
+        "link": "https://www.techm.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-27"
+      },
+      {
+        "title": "강태영 농협은행장, 2+1 체제 첫 연임 행장 됐다…수익성·AX 높은 평가 ... 새 창 열림",
+        "link": "https://www.fntimes.com/html/view.php?ud=2026122416565939605e6e69892f_18",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-27"
+      },
+      {
+        "title": "반도체 규제 등에 코스피 약세...코스닥 상승 전환 새 창 열림",
+        "link": "https://www.ytn.co.kr/_ln/0102_202612281207424954",
+        "source": "YTN",
+        "tier": "A",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "[이슈PICK+] 코스피, 8개월 만에 외국인 비중 최저···'팔자' 행진 이어... 새 창 열림",
+        "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=411072",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-27"
+      },
+      {
+        "title": "2027년 산업 기상도는?…“반도체 ‘맑음’, 자동차·기계 ‘흐림’” 새 창 열림",
+        "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749606&ref=A",
+        "source": "KBS",
+        "tier": "S",
+        "date": "2026-12-27"
+      },
+      {
+        "title": "AI 거품 붕괴하면 한국·대만 최대 피해…블룸버그, 세계 경제 1조7000억... 새 창 열림",
+        "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311598",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-28"
+      }
+    ],
+    "pm_domestic": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-27"
+      },
+      {
+        "title": "20대 10명 중 4명 지쿠 가입…대학 학생총회 심야 이용량 29배↑ 새 창 열림",
+        "link": "https://biz.chosun.com/it-science/ict/2026/12/28/HFCZ35BSZJHNFL67HZVAYQDRCI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "31일 보신각서 '제야의 종'…종각역 무정차·대중교통 새벽 2시까지 새 창 열림",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=01403846645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "tier": "B",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "표준 올라탄 피클…네이버는 ‘개별 제휴’ 고수 새 창 열림",
+        "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612232156447100700",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-27"
+      }
+    ],
+    "ebike_delivery": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-27"
+      },
+      {
+        "title": "2027년 붉은 양의 해…서울시, 보신각 '제야의 종' 타종행사 개최 새 창 열림",
+        "link": "https://www.mt.co.kr/policy/2026/12/27/2026122710534848067",
+        "source": "머니투데이",
+        "tier": "B",
+        "date": "2026-12-27"
+      },
+      {
+        "title": "성시경의 '경탁주', 배민B마트서 2종·믹스팩 퀵배송 시작 새 창 열림",
+        "link": "https://www.slist.kr/news/articleView.html?idxno=793093",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-27"
+      },
+      {
+        "title": "백화점은 1조 잭팟, 홈플러스는 셧다운…유통가 뒤흔든 1년 [정지은의 유... 새 창 열림",
+        "link": "https://www.hankyung.com/article/202612284431i",
+        "source": "한국경제",
+        "tier": "A",
+        "date": "2026-12-27"
+      },
+      {
+        "title": "[내게 맞는 AI 비서는] '모두의 AI' 등 9종 경쟁 본격화…예약부터 문서... 새 창 열림",
+        "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103930",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-27"
+      },
+      {
+        "title": "프리랜서 세금 덜 떼고, 카드공제 그대로…새해 달라지는 자영업자 세금 새 창 열림",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=02368166645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "tier": "B",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "소상공인 지원에 8.5조원 투입…이차보전·직접대출 확대 새 창 열림",
+        "link": "https://biz.sbs.co.kr/article_hub/20000355307?division=NAVER",
+        "source": "SBS",
+        "tier": "A",
+        "date": "2026-12-27"
+      }
+    ]
   }
 };
