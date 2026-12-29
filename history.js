@@ -40368,5 +40368,195 @@ window.historyData = {
         "date": "2026-12-27"
       }
     ]
+  },
+  "2026-12-29": {
+    "macro": [
+      {
+        "title": "소비세 8%→1% 파격 인하에도…카레값은 더 오른다 새 창 열림",
+        "link": "https://www.hankyung.com/article/202612298203i",
+        "source": "한국경제",
+        "tier": "A",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "골드만삭스 \"미 연준, 내년 1월 금리 인상...11월 인하 가능성\" 새 창 열림",
+        "link": "https://www.ytn.co.kr/_ln/0104_202612291350547466",
+        "source": "YTN",
+        "tier": "A",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "EBN 새 창 열림",
+        "link": "https://www.ebn.co.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "[N2 모닝 경제 브리핑-12월 29일] 美 증시, 쿠바 공습·반도체 수출규제... 새 창 열림",
+        "link": "https://www.news2day.co.kr/article/20261228500092",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "[데스크칼럼]모험자본 키우라면서 위험은 피하라는 생산적 금융 새 창 열림",
+        "link": "https://www.m-i.kr/news/articleView.html?idxno=2036225",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "[단독]서민 내 집 마련 돕던 정책 주담대 연체 액 3년 새 45% 급증… 지방... 새 창 열림",
+        "link": "https://www.chosun.com/economy/stock-finance/2026/12/29/EN3OO4OQRBGORBZ5ZPU5J42WJE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "美 쿠바 공격에 엔저 심화... 달러 당 163엔 육박 새 창 열림",
+        "link": "https://www.chosun.com/international/international_general/2026/12/29/6VE3K6EVYRGWNIXKCDLSN6T62M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "BNK금융 \"내년 동남권 경제 2.7% 성장…전국 수준 밑돌 듯\" 새 창 열림",
+        "link": "https://www.yna.co.kr/view/AKR20261229105100051?input=1195m",
+        "source": "연합뉴스",
+        "tier": "S",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "전국 공항에 16조4000억 투입…가덕도 2035년 개항·새만금 법적분쟁 대... 새 창 열림",
+        "link": "https://www.newsian.co.kr/news/articleView.html?idxno=104066",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "ING \"2027년 한국 수출 성장세 지속…원화 강세 가능성\" 새 창 열림",
+        "link": "https://www.lawissue.co.kr/view.php?ud=20261229131430137204ead0791_12",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-28"
+      }
+    ],
+    "pm_domestic": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "서울시, 31일 보신각 '2026 제야의 종 타종행사' 개최… 안전·교통대책... 새 창 열림",
+        "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1111005",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "서울대서 이용량 29배 '껑충'…밤샘 학생총회에 뜻밖의 특수 새 창 열림",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=03283286645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "tier": "B",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "순천시, 지속가능 교통도시 우수상…공영자전거 ‘온누리’는 최우수정... 새 창 열림",
+        "link": "https://gj.newdaily.co.kr/site/data/html/2026/12/28/2026122850334.html",
+        "source": "뉴데일리",
+        "tier": "C",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "순천시, 지속가능 교통도시 '우수상'…공영자전거 정책 '최우수' 새 창 열림",
+        "link": "https://news.tf.co.kr/read/national/2406160.htm",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "[중국 특징주] 中 이륜 전기 차 업계 신제품 경쟁…초고속 충전·배터리... 새 창 열림",
+        "link": "https://www.newspim.com/news/view/20261229000349",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "서울타임즈뉴스 새 창 열림",
+        "link": "https://seoultimes.news/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "표준 올라탄 피클…네이버는 ‘개별 제휴’ 고수 새 창 열림",
+        "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612232156447100700",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-28"
+      }
+    ],
+    "ebike_delivery": [
+      {
+        "title": "서울시, 31일 보신각 '2026 제야의 종 타종행사' 개최… 안전·교통대책... 새 창 열림",
+        "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1111005",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "CATCH NEWS 새 창 열림",
+        "link": "https://www.catchnews.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "임실군 2026 산타축제 기간 54명 고향사랑기부금 기탁 새 창 열림",
+        "link": "https://www.news1.kr/local/jeonbuk/6401604",
+        "source": "뉴스1",
+        "tier": "B",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "\"배달 오토바이 안 된다\"는 아파트, 절반은 강남에... '천룡인' 아파트 ... 새 창 열림",
+        "link": "https://www.hankookilbo.com/news/article/A2026122909240000543?did=NA",
+        "source": "한국일보",
+        "tier": "C",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "더벨 새 창 열림",
+        "link": "https://www.thebell.co.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "[중국 특징주] 中 이륜 전기 차 업계 신제품 경쟁…초고속 충전·배터리... 새 창 열림",
+        "link": "https://www.newspim.com/news/view/20261229000349",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "‘ 배달 갑질’하는 천룡인 아파트…역시나 서울 강남에 집중? [잇슈#태그... 새 창 열림",
+        "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750705&ref=A",
+        "source": "KBS",
+        "tier": "S",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "점심값 20불 후반…젊은층 식비 부담↑ 새 창 열림",
+        "link": "https://www.koreadaily.com/article/20261228201219618",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-28"
+      }
+    ]
   }
 };
