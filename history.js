@@ -40558,5 +40558,202 @@ window.historyData = {
         "date": "2026-12-28"
       }
     ]
+  },
+  "2026-12-30": {
+    "macro": [
+      {
+        "title": "미국 투자이민 최소 투자금 93만7500달러로 확정… 2027년 1월 1일 접수분... 새 창 열림",
+        "link": "https://www.joongang.co.kr/article/25491962",
+        "source": "중앙일보",
+        "tier": "S",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "새해 채권 시장에 ’129조 기금' 온다… 만기 짧은 AA급 회사채 주목 새 창 열림",
+        "link": "https://www.chosun.com/economy/money/2026/12/30/O4XQDLJS6REEVNJCWDC7Q5UQLI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "[마켓인]완판 행진에도 웃돈 얹었다…회사채 ‘언더 발행’ 3년 전으로... 새 창 열림",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=03440726645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "tier": "B",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "롤러코스터 탄 2026…사진으로 돌아보는 한 해上[노컷한컷] 새 창 열림",
+        "link": "https://www.nocutnews.co.kr/news/6628755?utm_source=naver&utm_medium=article&utm_campaign=20261230090026",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "경기지역 대출 한 달 새 2조4000억 원 증가…기업 대출 확대 새 창 열림",
+        "link": "https://www.kgnews.co.kr/news/article.html?no=925740",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "서민 내집 마련 돕는 ‘정책 주택 대출 ’ 연체 액 3년 새 45% 급증 새 창 열림",
+        "link": "https://www.chosun.com/economy/stock-finance/2026/12/30/SZ6YCR6NGFD63FE6IPXKGL7JWM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "코스피, 장중 1%대 약세 지속...코스닥은 강세 새 창 열림",
+        "link": "https://www.ytn.co.kr/_ln/0102_202612301216192693",
+        "source": "YTN",
+        "tier": "A",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "[올댓차이나] 위안화 기준치 1달러=6.6998위안…0.006% 절상 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20261230_0003929332",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "중소벤처중견기업, 연초 경기 전망 ‘우울’ 새 창 열림",
+        "link": "https://www.metroseoul.co.kr/article/20261230500377",
+        "source": "서울신문",
+        "tier": "B",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "울산 청년 가구 51.1%가 '나 홀로'…부채 사유 77.2%는 주거비 새 창 열림",
+        "link": "https://www.news1.kr/local/ulsan/6402939",
+        "source": "뉴스1",
+        "tier": "B",
+        "date": "2026-12-29"
+      }
+    ],
+    "pm_domestic": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "딜사이트 새 창 열림",
+        "link": "https://dealsite.co.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "서울대서 이용량 29배 '껑충'…밤샘 학생총회에 뜻밖의 특수 새 창 열림",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=03283286645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "tier": "B",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "[서평] AI 도입했는데 일은 그대로…신간 '왜 아직도 사람이 하고 있습... 새 창 열림",
+        "link": "https://www.asiatime.co.kr/article/20261230500058",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "고령자 친화 키오스크 개발…생활 속 공공디자인 넓힌다 새 창 열림",
+        "link": "https://www.yna.co.kr/view/AKR20261230031100005?input=1195m",
+        "source": "연합뉴스",
+        "tier": "S",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "'오토바이 천국' 베트남, 전기 바이크 열풍 새 창 열림",
+        "link": "https://www.hankyung.com/article/2026122991461",
+        "source": "한국경제",
+        "tier": "A",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "중앙이코노미뉴스 새 창 열림",
+        "link": "https://www.joongangenews.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "'전국 TOP10' 염정우 안산시의원, 매니페스토 약속대상 최우수 새 창 열림",
+        "link": "https://www.mt.co.kr/policy/2026/12/29/2026122917124835852",
+        "source": "머니투데이",
+        "tier": "B",
+        "date": "2026-12-29"
+      }
+    ],
+    "ebike_delivery": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "엑스트론, 2027 신제품 컨퍼런스 성료…자동변속 전기자전거 4종 선보여 새 창 열림",
+        "link": "https://www.itbiznews.com/news/articleView.html?idxno=236017",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "KPI뉴스 새 창 열림",
+        "link": "https://www.kpinews.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "전기 배달 오토바이 ‘200만원 지원’…골목 소음 잡는다 새 창 열림",
+        "link": "https://www.hani.co.kr/arti/society/environment/1294301.html",
+        "source": "한겨레",
+        "tier": "A",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "최혜경 경기도의원, 배달앱 악성 리뷰·허위 환불 근절 정책 간담회 개... 새 창 열림",
+        "link": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/30/20261230500076?wlog_tag3=naver",
+        "source": "서울신문",
+        "tier": "B",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "AI가 대신 일하는 시대…국산 에이전트, 경쟁 생존 조건은 새 창 열림",
+        "link": "https://www.mt.co.kr/future/2026/12/30/2026122814164975070",
+        "source": "머니투데이",
+        "tier": "B",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "광명시, 배달 전기이륜차 2030년까지 300대 보급 새 창 열림",
+        "link": "https://www.sentv.co.kr/article/view/sentv202612300072",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "\"헬멧 벗고 신분증 맡겨라\"…'천룡인 아파트' 전국 263곳, 절반이 강남·... 새 창 열림",
+        "link": "https://www.nocutnews.co.kr/news/6629016?utm_source=naver&utm_medium=article&utm_campaign=20261230120427",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "닭고기·원두 공급가 갈등 번지나…치킨·커피 전문점 직격탄 새 창 열림",
+        "link": "https://biz.heraldcorp.com/article/10984029?ref=naver",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-30"
+      }
+    ]
   }
 };
