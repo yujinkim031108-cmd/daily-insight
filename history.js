@@ -40755,5 +40755,202 @@ window.historyData = {
         "date": "2026-12-30"
       }
     ]
+  },
+  "2026-12-31": {
+    "macro": [
+      {
+        "title": "올해 물가 2.7% 상승‥3년 만에 가장 높아 새 창 열림",
+        "link": "https://imnews.imbc.com/replay/2026/nw1200/article/10004439_36967.html",
+        "source": "MBC",
+        "tier": "S",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "기름값·컴퓨터값까지 '껑충'… 물가 상승률 3년 만에 '최고' 새 창 열림",
+        "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918099&plink=ORI&cooper=NAVER",
+        "source": "SBS",
+        "tier": "A",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "연준 “내년에도 금리 인상…물가 안 잡히면 ‘빅스텝’ 가능” 새 창 열림",
+        "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752997&ref=A",
+        "source": "KBS",
+        "tier": "S",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "연합인포맥스 새 창 열림",
+        "link": "https://news.einfomax.co.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "주담대 갈아타기 비용 비싸진다…은행권 내년 수수료 인상 새 창 열림",
+        "link": "https://biz.sbs.co.kr/article_hub/20000356084?division=NAVER",
+        "source": "SBS",
+        "tier": "A",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "김정남 신한은행장 내년 리딩뱅크 수성 승부수는 '퇴직연금·WM' 새 창 열림",
+        "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=262601",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "AI가 바꾼 부의 지도…투자 성적표는 ‘극과 극’ 새 창 열림",
+        "link": "https://www.metroseoul.co.kr/article/20261231500118",
+        "source": "서울신문",
+        "tier": "B",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "美다우 4% 오를 때 日닛케이 21% 뛰었다..내년 8만 갈까 새 창 열림",
+        "link": "https://www.fnnews.com/news/202612311241294646",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "\"北 3%대 경제성장률 지속에도 내년 예산은 보수적 편성\" 새 창 열림",
+        "link": "https://www.yna.co.kr/view/AKR20261231080300504?input=1195m",
+        "source": "연합뉴스",
+        "tier": "S",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "대학 나와도 취업할 곳이 없다…중국서 2억명 넘어선 '이들' [차이나 워... 새 창 열림",
+        "link": "https://www.hankyung.com/article/202612313385i",
+        "source": "한국경제",
+        "tier": "A",
+        "date": "2026-12-30"
+      }
+    ],
+    "pm_domestic": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "딜사이트 새 창 열림",
+        "link": "https://dealsite.co.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "'타종행사' 밤 11시부터 종각역 무정차…지하철·버스 새벽 2시까지 연장 새 창 열림",
+        "link": "https://www.news1.kr/local/moi/6403944",
+        "source": "뉴스1",
+        "tier": "B",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "고령자 친화 키오스크 개발…생활 속 공공디자인 넓힌다 새 창 열림",
+        "link": "https://www.yna.co.kr/view/AKR20261230031100005?input=1195m",
+        "source": "연합뉴스",
+        "tier": "S",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "\"한국형 녹색대전환, 광명에서 시동 걸었다\" 새 창 열림",
+        "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206702",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "[유통브리핑] 정용진 신세계그룹 회장, 트럼프 신년행사 참석 외 새 창 열림",
+        "link": "https://www.seoulfn.com/news/articleView.html?idxno=647386",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "한양대 한국어문화원·경기도, AI ‘공공언어 순화도우미’ 개발…행정... 새 창 열림",
+        "link": "https://www.seoul.co.kr/news/society/2026/12/31/20261231500032?wlog_tag3=naver",
+        "source": "서울신문",
+        "tier": "B",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "부천시의회, 출범 6개월 ‘민생 혁신과 실질적 견제’로 미래 발전 토대... 새 창 열림",
+        "link": "https://sports.donga.com/region/article/all/20261231/135296434/1",
+        "source": "동아일보",
+        "tier": "S",
+        "date": "2026-12-31"
+      }
+    ],
+    "ebike_delivery": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "엑스트론, 2027년형 전기자전거 공개… 자동변속 4종 예상가 169만 원부... 새 창 열림",
+        "link": "https://www.etnews.com/20261230000413",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "보신각 타종·도심 카운트다운···서울 곳곳 송년·새해맞이 행사 새 창 열림",
+        "link": "https://www.khan.co.kr/article/202612310804001",
+        "source": "경향신문",
+        "tier": "A",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "왓더버거, 배달 앱 마케팅 앞세워 가맹점 매출 확대 도와 새 창 열림",
+        "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256485",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "딜사이트경제TV 새 창 열림",
+        "link": "https://www.dailyimpact.co.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "요기요 , AI 에이전트 '피클' 협력…대화형 주문·결제 연동 추진 새 창 열림",
+        "link": "https://www.yna.co.kr/view/AKR20261231081800030?input=1195m",
+        "source": "연합뉴스",
+        "tier": "S",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "[경기] 광명시, 전기 이륜차 전환에 최대 256만 원 지원 새 창 열림",
+        "link": "https://www.ytn.co.kr/_ln/0115_202612311015117332",
+        "source": "YTN",
+        "tier": "A",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "오토바이 막아 배달 늦었더니 \"음식 식었다\"… 배달 기사들 '분통' 새 창 열림",
+        "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190071.html",
+        "source": "TV조선",
+        "tier": "B",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "\"소상공인 수수료 부담 완화\"…상생 배달 앱 뜬다[새해 달라지는 것] 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20261231_0003930730",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2026-12-30"
+      }
+    ]
   }
 };
