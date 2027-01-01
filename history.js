@@ -40952,5 +40952,188 @@ window.historyData = {
         "date": "2026-12-30"
       }
     ]
+  },
+  "2027-01-01": {
+    "macro": [
+      {
+        "title": "작년 한해 물가 2.7% 뛰었는데...“새해도 물가 높을 것” 전망 [Pick코노... 새 창 열림",
+        "link": "https://www.sedaily.com/article/20133366?ref=naver",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "트럼프, 이란 때리고 호르무즈 막힌 2026년…브렌트유, 1년 새 48% 폭등 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20270101_0003932147",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "또 날뛰는 전쟁·관세에 실종된 연말연시 랠리 [트럼프 스톡커] 새 창 열림",
+        "link": "https://www.sedaily.com/article/20133381?ref=naver",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "[사설] 커지는 고물가·고금리 경고음… 취약층 부담부터 덜어야 새 창 열림",
+        "link": "https://www.seoul.co.kr/news/editOpinion/editorial/2027/01/01/20270101027012?wlog_tag3=naver",
+        "source": "서울신문",
+        "tier": "B",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "가계대출 총량 관리에 닫았던 문 다시 연다..신용대출 한도 확대·주담... 새 창 열림",
+        "link": "https://kpenews.com/View.aspx?No=4382774",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "“고정금리가 더 싸네”…새해 주담대 이자 줄이는 전략 새 창 열림",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=01525206648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "tier": "B",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "오늘(1일) 금시세 1000원↑…순금 1돈 살 때 67만5000원 새 창 열림",
+        "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99584",
+        "source": "",
+        "tier": "D",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "대한민국 정책브리핑 새 창 열림",
+        "link": "https://www.korea.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "김민석 “함께 성장” 장동혁 “다시 국민의 나라로”…여야 새해 동상... 새 창 열림",
+        "link": "https://www.segye.com/newsView/20270101505422?OutUrl=naver",
+        "source": "",
+        "tier": "D",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "\"일자리도, 일할 사람도 없다\"…기로에 선 한국 노동시장['내일'은 어디... 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20261231_0003931929",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2027-01-01"
+      }
+    ],
+    "pm_domestic": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "[2027 전망] 불황 터널 길어진 철강…현지화·고부가 재편 '화두' 새 창 열림",
+        "link": "https://daily.hankooki.com/news/articleView.html?idxno=1440677",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "'타종행사' 밤 11시부터 종각역 무정차…지하철·버스 새벽 2시까지 연장 새 창 열림",
+        "link": "https://www.news1.kr/local/moi/6403944",
+        "source": "뉴스1",
+        "tier": "B",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "박승원 광명시장 “민생 회복·교통 혁신으로 시민 행복 실현” 새 창 열림",
+        "link": "https://www.viva100.com/article/20270101500096",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "한양대 한국어문화원·경기도, AI ‘공공언어 순화도우미’ 개발…행정... 새 창 열림",
+        "link": "https://www.seoul.co.kr/news/society/2026/12/31/20261231500032?wlog_tag3=naver",
+        "source": "서울신문",
+        "tier": "B",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "부천시의회, 출범 6개월 ‘민생 혁신과 실질적 견제’로 미래 발전 토대... 새 창 열림",
+        "link": "https://sports.donga.com/region/article/all/20261231/135296434/1",
+        "source": "동아일보",
+        "tier": "S",
+        "date": "2027-01-01"
+      }
+    ],
+    "ebike_delivery": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "양극단으로 치달은 한 해, 2026 패션 모먼트 19! 새 창 열림",
+        "link": "https://www.vogue.co.kr/2026/12/31/%ec%96%91%ea%b7%b9%eb%8b%a8%ec%9c%bc%eb%a1%9c-%ec%b9%98%eb%8b%ac%ec%9d%80-%ed%95%9c-%ed%95%b4-2026-%ed%8c%a8%ec%85%98-%eb%aa%a8%eb%a8%bc%ed%8a%b8-20/?utm_source=naver&utm_medium=partnership",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "오늘의뉴스 - 근로장려금 360만원에서 사상 최대 수출까지 새 창 열림",
+        "link": "https://www.topstarnews.net/news/articleView.html?idxno=16315883",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "뉴스웍스 새 창 열림",
+        "link": "https://www.newsworks.co.kr/",
+        "source": "",
+        "tier": "D",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "IT조선 새 창 열림",
+        "link": "https://it.chosun.com/",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "AI에 고객 뺏길라…유통업계 '쇼핑 주도권' 쟁탈전[AI가 바꾸는 장바구... 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20270101_0003932239",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "\"AI 시대에도 중심은 사람\"…박승원 광명시장, 3대 약속 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20270101_0003932245",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "[2027 신춘문예] 출구 대신 옆: ‘자본주의 리얼리즘’ 시대의 한국 동시... 새 창 열림",
+        "link": "https://www.chosun.com/culture-life/culture_general/2027/01/01/JACNOWCD3ZGKZAC2OPJQUYNLNY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "배달 앱 수수료 덜고 산재 문턱 낮춘다…새해 달라지는 소상공인 지원 새 창 열림",
+        "link": "https://www.news1.kr/industry/sb-founded/6404207",
+        "source": "뉴스1",
+        "tier": "B",
+        "date": "2027-01-01"
+      }
+    ]
   }
 };
