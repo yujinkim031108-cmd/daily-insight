@@ -41135,5 +41135,167 @@ window.historyData = {
         "date": "2027-01-01"
       }
     ]
+  },
+  "2027-01-02": {
+    "macro": [
+      {
+        "title": "새해엔 돈 좀 모으고 싶은데…어디서부터 아낄까 [세쓸통] 새 창 열림",
+        "link": "https://www.newsis.com/view/NISX20261231_0003931869",
+        "source": "뉴시스",
+        "tier": "B",
+        "date": "2027-01-02"
+      },
+      {
+        "title": "리서치센터장 24인이 꼽은 '올해 빗나갈 전망'…AI·반도체 엇갈린 시선 새 창 열림",
+        "link": "https://www.news1.kr/finance/general-stock/6405088",
+        "source": "뉴스1",
+        "tier": "B",
+        "date": "2027-01-02"
+      },
+      {
+        "title": "이란 재공습에 시험대 오른 코스피 5000선…2027년 첫 증시, 반도체가 버... 새 창 열림",
+        "link": "https://www.newspim.com/news/view/20270102000052",
+        "source": "",
+        "tier": "D",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "트럼프 이란 공습 재개… 요르단 미사일 대응에 1월 4일 증시 비상 새 창 열림",
+        "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089712",
+        "source": "",
+        "tier": "D",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "[고금리 공습/下] '조달비용·건전성' 이중고에···은행권 자금운용 궤... 새 창 열림",
+        "link": "https://www.seoulfn.com/news/articleView.html?idxno=647167",
+        "source": "",
+        "tier": "D",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "이란 공습발 유가 급등에 고금리 장기화 전망…국내 채권·여신시장 불... 새 창 열림",
+        "link": "https://www.newspim.com/news/view/20270102000056",
+        "source": "",
+        "tier": "D",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "휘발유 가격 상한 풀자마자 이란전 … 1700원대 안착 '빨간불' [정미년 ... 새 창 열림",
+        "link": "https://biz.newdaily.co.kr/site/data/html/2027/01/02/2027010250032.html",
+        "source": "뉴데일리",
+        "tier": "C",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "중앙신문 새 창 열림",
+        "link": "https://www.jasm.co.kr",
+        "source": "",
+        "tier": "D",
+        "date": "2027-01-02"
+      },
+      {
+        "title": "OECD 평균 1.5배 자영업 과잉 … 내수·고용·성장잠재력 갉아먹는 ' 경제 ... 새 창 열림",
+        "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/27/2026122750034.html",
+        "source": "뉴데일리",
+        "tier": "C",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "[신경진의 민감(敏感) 중국어] 상안 새 창 열림",
+        "link": "https://www.joongang.co.kr/article/25492733",
+        "source": "중앙일보",
+        "tier": "S",
+        "date": "2027-01-02"
+      }
+    ],
+    "pm_domestic": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "[2027 전망] 불황 터널 길어진 철강…현지화·고부가 재편 '화두' 새 창 열림",
+        "link": "https://daily.hankooki.com/news/articleView.html?idxno=1440677",
+        "source": "",
+        "tier": "D",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "[신년사] 박승원 광명시장 \"AI·첨단산업으로 도약...시민의 시대 열겠다... 새 창 열림",
+        "link": "https://www.newspim.com/news/view/20270101000137",
+        "source": "",
+        "tier": "D",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "전문가 꿀팁, 2027년 운동 꾸준히 하는 10가지 방법 새 창 열림",
+        "link": "https://www.gqkorea.co.kr/2027/01/01/%ec%a0%84%eb%ac%b8%ea%b0%80-%ea%bf%80%ed%8c%81-2027%eb%85%84-%ec%9a%b4%eb%8f%99-%ea%be%b8%ec%a4%80%ed%9e%88-%ed%95%98%eb%8a%94-10%ea%b0%80%ec%a7%80-%eb%b0%a9%eb%b2%95/?utm_source=naver&utm_medium=partnership",
+        "source": "",
+        "tier": "D",
+        "date": "2027-01-01"
+      }
+    ],
+    "ebike_delivery": [
+      {
+        "title": "© NAVER Corp. 새 창 열림",
+        "link": "https://www.navercorp.com/",
+        "source": "",
+        "tier": "D",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "오늘의뉴스 - 근로장려금 360만원에서 사상 최대 수출까지 새 창 열림",
+        "link": "https://www.topstarnews.net/news/articleView.html?idxno=16315883",
+        "source": "",
+        "tier": "D",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "[IT큐레이션] I로 시작하는 자들의 두 번째 구세주, 에이전트 이코노미... 새 창 열림",
+        "link": "https://www.econovill.com/news/articleView.html?idxno=763171",
+        "source": "",
+        "tier": "D",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "3500만 쿠팡 독주 속 컬리·쓱닷컴 약진…e커머스 판 흔들까[2027 유통 대... 새 창 열림",
+        "link": "https://www.news1.kr/industry/distribution/6403514",
+        "source": "뉴스1",
+        "tier": "B",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "AI 비서 춘추전국시대…최종 승자 가를 2가지 키워드는 새 창 열림",
+        "link": "https://www.hani.co.kr/arti/economy/it/1294713.html",
+        "source": "한겨레",
+        "tier": "A",
+        "date": "2027-01-02"
+      },
+      {
+        "title": "[신년사]박승원 광명시장, '경제 성장 삼각축' 구축…AI기본사회 선도 새 창 열림",
+        "link": "https://www.etnews.com/20270101000111",
+        "source": "",
+        "tier": "D",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "[2027 신춘문예] 출구 대신 옆: ‘자본주의 리얼리즘’ 시대의 한국 동시... 새 창 열림",
+        "link": "https://www.chosun.com/culture-life/culture_general/2027/01/01/JACNOWCD3ZGKZAC2OPJQUYNLNY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "source": "조선일보",
+        "tier": "S",
+        "date": "2027-01-02"
+      },
+      {
+        "title": "계양구, 지역상권 살리기 5개년 전략 수립…빅데이터로 골목경제 진단 새 창 열림",
+        "link": "https://www.viva100.com/article/20270102500068",
+        "source": "",
+        "tier": "D",
+        "date": "2027-01-02"
+      }
+    ]
   }
 };
